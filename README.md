@@ -1,6 +1,6 @@
-# 健身小组件 Studio
+# 健身小组件 Studio 1.7.0
 
-在 iPhone 上同时看今日步数、昨夜睡眠和今日饮水。三项目标可以单独设置，支持小号和中号、浅色和深色，提供 27 个系列、162 款样式和 198 套配色。
+在 iPhone 上查看今日步数、昨夜睡眠和今日饮水，使用 iOS 27 及以上版本还可以轻点卡片运行快捷指令。三项目标可以单独设置，支持小号和中号、浅色和深色，提供 27 个系列、162 款样式和 198 套配色。
 
 **[导入到 Scripting](https://scripting.fun/import_scripts?urls=%5B%22https%3A%2F%2Fgithub.com%2Fxzzshiyi%2FFitnessWidgetStudio%2Freleases%2Flatest%2Fdownload%2Ffitness-widget-studio.scripting%22%5D)**　·　[下载 .scripting 安装包](https://github.com/xzzshiyi/FitnessWidgetStudio/releases/latest/download/fitness-widget-studio.scripting)　·　[查看发布记录](https://github.com/xzzshiyi/FitnessWidgetStudio/releases)
 
@@ -17,7 +17,11 @@ Studio 和旧版 FitnessWidget 可同时保留。两者的设置与缓存各自�
 
 ## 轻点小组件运行快捷指令
 
-在 iOS 27 及以上，长按桌面上的 Studio 小号或中号小组件，点「编辑小组件」→「快捷指令」→「添加新项目」，选择想运行的快捷指令。回到主屏幕，轻点卡片任意位置即可运行。若已有多项，长按拖动，把想用的那一项移到第一位。
+此功能需要 iOS 27 或更高版本，以及支持「快捷指令」列表的 Scripting。旧系统保留原有的点击行为。
+
+1. 长按主屏幕上的 Studio 小号或中号小组件，选择「编辑小组件」。
+2. 在「快捷指令」中点「添加新项目」，选择想运行的快捷指令，例如「记录饮水」。若已有多项，将要使用的那一项移至首位。
+3. 回到主屏幕，轻点卡片任意位置即可运行。
 
 每张卡片可以单独设置。清空列表后恢复原来的点击行为。「参数」仍可填写个人刻字。Studio 不会把健康数据作为输入传给快捷指令。请在主屏幕测试，App 内预览不能执行快捷指令。
 
